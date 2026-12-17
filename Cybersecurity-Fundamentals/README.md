@@ -19,7 +19,7 @@ This repository documents my learning journey through IBM SkillsBuild's Cybersec
 | Module | Status |
 |---|---|
 | Module 1 – Introduction to Cybersecurity | Completed |
-| Other modules | In Progress |
+| Module 2 - Key elements of Cybersecurity| Completed |
 
 ## Documentation
 
